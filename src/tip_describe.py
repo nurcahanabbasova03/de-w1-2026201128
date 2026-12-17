@@ -1,2 +1,2 @@
 import duckdb
-print(duckdb.sql("DESCRIBE SELECT * FROM 'sales_1.csv'"))
+print(duckdb.sql("DESCRIBE SELECT * FROM 'sales_2026201128.csv'"))
